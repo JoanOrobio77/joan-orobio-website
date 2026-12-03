@@ -821,14 +821,9 @@ html.js .reveal.is-visible {
 }
 
 @media (min-width: 900px) {
-  .about-layout,
   .contact-layout {
     grid-template-columns: 1.1fr 0.9fr;
     gap: 3.5rem;
-  }
-
-  .about-layout {
-    grid-template-columns: minmax(0, 46rem);
   }
 
   .project-list {
