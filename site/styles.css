@@ -1234,3 +1234,26 @@ html.js .reveal.is-visible {
     transform: none;
   }
 }
+
+/* Precios: etiqueta "Desde" y nota de forma de pago */
+.plan-from {
+  display: block;
+  margin-bottom: 0.1rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.plan-featured .plan-from {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.pricing-note {
+  margin: 1.25rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
