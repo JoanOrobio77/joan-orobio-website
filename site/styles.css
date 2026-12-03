@@ -827,6 +827,10 @@ html.js .reveal.is-visible {
     gap: 3.5rem;
   }
 
+  .about-layout {
+    grid-template-columns: minmax(0, 46rem);
+  }
+
   .project-list {
     grid-template-columns: 1fr 1fr;
     column-gap: 2.5rem;
