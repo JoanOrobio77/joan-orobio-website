@@ -841,6 +841,37 @@ html.js .reveal.is-visible {
   .hero-img {
     object-position: 78% center;
   }
+
+  .hero {
+    padding-top: 5rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .hero-lead {
+    font-size: 0.98rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-support {
+    font-size: 0.92rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-actions {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 auto;
+    padding: 0.8rem 0.7rem;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  .hero-secondary {
+    margin-top: 1rem;
+  }
 }
 
 /* ===== Rediseño de contenido y pulido (cambios Grok Build) ===== */
