@@ -3,62 +3,124 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joan Orobio — Ingeniero de Aprendizaje Automático & Científico de Datos</title>
-  <meta name="description" data-i18n="metaDesc" content="Joan Orobio: Ingeniero de Aprendizaje Automático y Científico de Datos en Palmira, Colombia. También diseño y desarrollo páginas web." />
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Joan Orobio — Ingeniero de Aprendizaje Automático y Científico de Datos</title>
+  <meta name="description" data-i18n="metaDesc" content="Joan Andrés Orobio Paz, Ingeniero de Aprendizaje Automático en Anyone AI (desde feb. 2026). Abierto a roles en IA/ML, ciencia de datos, MLOps y full stack. Palmira, Colombia." />
   <link rel="canonical" href="https://joanorobio.com/" />
   <meta name="robots" content="index, follow" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joan Orobio" />
   <meta property="og:url" content="https://joanorobio.com/" />
-  <meta property="og:title" content="Joan Orobio — Ingeniero de Aprendizaje Automático & Científico de Datos" />
-  <meta property="og:description" content="Ingeniero de Aprendizaje Automático y Científico de Datos en Palmira, Colombia. También diseño y desarrollo páginas web." />
-  <meta property="og:image" content="https://joanorobio.com/assets/hero-work.png" />
+  <meta property="og:title" content="Joan Orobio — Ingeniero de Aprendizaje Automático y Científico de Datos" />
+  <meta property="og:description" content="Ingeniero de Aprendizaje Automático y Científico de Datos en Palmira, Colombia. Abierto a roles en IA/ML, ciencia de datos, MLOps y full stack." />
+  <meta property="og:image" content="https://joanorobio.com/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Joan Orobio trabajando frente a un portátil" />
   <meta property="og:locale" content="es_CO" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Joan Orobio — Ingeniero de Aprendizaje Automático & Científico de Datos" />
-  <meta name="twitter:description" content="Ingeniero de Aprendizaje Automático y Científico de Datos en Palmira, Colombia. También diseño y desarrollo páginas web." />
-  <meta name="twitter:image" content="https://joanorobio.com/assets/hero-work.png" />
+  <meta name="twitter:title" content="Joan Orobio — Ingeniero de Aprendizaje Automático y Científico de Datos" />
+  <meta name="twitter:description" content="Ingeniero de Aprendizaje Automático y Científico de Datos en Palmira, Colombia. Abierto a roles en IA/ML, ciencia de datos, MLOps y full stack." />
+  <meta name="twitter:image" content="https://joanorobio.com/assets/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Joan Orobio trabajando frente a un portátil" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Joan Andrés Orobio Paz",
+    "alternateName": "Joan Orobio",
+    "url": "https://joanorobio.com/",
+    "image": "https://joanorobio.com/assets/portrait-864.webp",
+    "jobTitle": "Machine Learning Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Anyone AI"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Palmira",
+      "addressCountry": "CO"
+    },
+    "email": "orobiojoan39@gmail.com",
+    "sameAs": [
+      "https://github.com/JoanOrobio77",
+      "https://www.linkedin.com/in/joan-andres-orobio-paz"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+  <a class="skip-link" href="#contenido" data-i18n="skipLink">Saltar al contenido</a>
+
   <header class="site-header">
     <a class="logo" href="#inicio">Joan Orobio</a>
-    <nav class="nav" data-i18n-aria="navAria" aria-label="Principal">
-      <a href="#roles" data-i18n="navRoles">Roles</a>
+    <nav class="nav" id="site-nav" data-i18n-aria="navAria" aria-label="Principal">
       <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+      <a href="#experiencia" data-i18n="navExperience">Experiencia</a>
+      <a href="#stack" data-i18n="navStack">Stack</a>
       <a href="#servicios" data-i18n="navWeb">Páginas web</a>
       <a href="#contacto" data-i18n="navContact">Contacto</a>
+      <a class="nav-mobile-only nav-cv" href="cv/Joan-Orobio-CV.pdf" data-i18n="heroCtaCv">Descargar CV</a>
+      <a class="nav-mobile-only nav-wa" href="https://wa.me/573128540710" target="_blank" rel="noopener" data-i18n-whatsapp="waHero">WhatsApp</a>
     </nav>
     <div class="header-actions">
-      <button type="button" class="lang-toggle" id="langToggle" aria-pressed="false" data-i18n-aria="langToggleAria" aria-label="Cambiar idioma a inglés">
+      <button type="button" class="lang-toggle" id="langToggle" aria-pressed="false" data-i18n-aria="langToggleAria" aria-label="Idioma actual: español. Cambiar a inglés.">
         <span class="lang-code">ES</span>
         <span class="lang-switch" aria-hidden="true">
           <span class="lang-knob"></span>
         </span>
         <span class="lang-code">EN</span>
       </button>
-      <a class="btn btn-sm btn-whatsapp" href="https://wa.me/573128540710" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-sm btn-primary header-cv" href="cv/Joan-Orobio-CV.pdf" data-i18n="heroCtaCv">Descargar CV</a>
     </div>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
+      <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
   </header>
 
-  <main>
+  <main id="contenido">
     <section id="inicio" class="hero">
       <div class="hero-media" aria-hidden="true">
-        <img src="assets/hero-work.png" alt="" class="hero-img" />
+        <picture>
+          <source type="image/avif" srcset="assets/hero-work.avif" />
+          <source type="image/webp" srcset="assets/hero-work.webp" />
+          <img src="assets/hero-work.jpg" alt="" class="hero-img" width="1280" height="720" fetchpriority="high" decoding="async" />
+        </picture>
         <div class="hero-veil"></div>
       </div>
       <div class="hero-content">
         <p class="brand reveal">Joan Orobio</p>
-        <h1 class="reveal delay-1" data-i18n-html="heroTitle">Ingeniero de Aprendizaje Automático<br /><span>&amp; Científico de Datos</span></h1>
+        <p class="hero-fullname reveal">Joan Andrés Orobio Paz</p>
+        <p class="hero-open reveal delay-1" data-i18n="heroOpen">Abierto a roles en IA/ML, ciencia de datos, MLOps y full stack.</p>
+        <h1 class="reveal delay-1" data-i18n-html="heroTitle">Ingeniero de Aprendizaje Automático<br /><span>y Científico de Datos</span></h1>
+        <p class="hero-support reveal delay-2" data-i18n="heroSupport">Ingeniero de Aprendizaje Automático en Anyone AI desde febrero de 2026. Tecnólogo en Análisis y Desarrollo de Software (SENA) y especialización en Machine Learning de Anyone AI. Vivo en Palmira, Colombia.</p>
+        <!-- TODO [completar]: confirmar el nombre exacto de la especialización de Anyone AI y el año de finalización. -->
         <p class="hero-lead reveal delay-2" data-i18n="heroLead">
-          Convierto datos en decisiones claras y también construyo páginas web que ayudan a tu negocio a verse profesional en internet.
+          Diseño, entreno y despliego modelos de aprendizaje automático sobre datos reales: visión por computadora, NLP, riesgo crediticio y predicción. También construyo el software que los pone en producción, con Python, Docker, AWS y desarrollo full stack cuando el problema lo pide.
         </p>
         <div class="hero-actions reveal delay-3">
-          <a class="btn btn-primary" href="#proyectos" data-i18n="heroCtaProjects">Ver proyectos</a>
-          <a class="btn btn-ghost" data-i18n="heroCtaWhatsapp" data-i18n-whatsapp="waHero" href="https://wa.me/573128540710?text=Hola%20Joan%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+          <!-- TODO [completar]: Joan debe subir el archivo a site/cv/Joan-Orobio-CV.pdf. Hasta entonces este enlace puede dar 404. -->
+          <a class="btn btn-primary" href="cv/Joan-Orobio-CV.pdf" data-i18n="heroCtaCv">Descargar CV</a>
+          <a class="btn btn-ghost" href="#proyectos" data-i18n="heroCtaProjects">Ver proyectos</a>
+          <a class="btn btn-whatsapp" data-i18n="heroCtaWhatsapp" data-i18n-whatsapp="waHero" href="https://wa.me/573128540710?text=Hola%20Joan%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" rel="noopener">Hablar por WhatsApp</a>
         </div>
+        <p class="hero-secondary reveal delay-3">
+          <a href="https://www.linkedin.com/in/joan-andres-orobio-paz" target="_blank" rel="noopener" data-i18n="heroCtaLinkedin">Contáctame en LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="#servicios" data-i18n="heroWebLink">¿Necesitas una página web para tu negocio?</a>
+        </p>
       </div>
     </section>
 
@@ -90,43 +152,13 @@
       </div>
     </section>
 
-    <section class="section about">
-      <div class="about-layout">
-        <div class="about-copy reveal">
-          <p class="eyebrow" data-i18n="aboutEyebrow">Sobre mí</p>
-          <h2 data-i18n="aboutTitle">Software, datos e impacto desde Palmira</h2>
-          <p data-i18n="aboutP1">
-            Soy desarrollador de software con más de 2 años de experiencia, especializado en Machine Learning.
-            Trabajo con Python, Numpy, Pandas, Scikit-learn, Keras, PyTorch, Docker y AWS.
-            Ahora mismo estoy en un proyecto de predicción de tarifa y duración de taxis en Nueva York (NYC Taxi).
-          </p>
-          <p data-i18n="aboutP2">
-            Lideré proyectos desde antes de mi carrera y, en prácticas profesionales en Smurfit Westrock,
-            construí desde cero un aplicativo para el control logístico de troqueles que quedó operativo en la industria.
-          </p>
-          <ul class="chips" data-i18n-aria="techAria" aria-label="Tecnologías">
-            <li>Python</li>
-            <li>PyTorch</li>
-            <li>Scikit-learn</li>
-            <li>AWS</li>
-            <li>Docker</li>
-            <li>React</li>
-            <li>Node.js</li>
-          </ul>
-        </div>
-        <figure class="about-photo reveal delay-1">
-          <img src="assets/portrait.png" data-i18n-alt="aboutImgAlt" alt="Retrato de Joan Orobio" />
-        </figure>
-      </div>
-    </section>
-
     <section id="proyectos" class="section projects">
       <div class="section-head">
-        <p class="eyebrow" data-i18n="projectsEyebrow">Portafolio</p>
-        <h2 data-i18n="projectsTitle">Proyectos que construyo</h2>
+        <p class="eyebrow" data-i18n="projectsEyebrow">Proyectos</p>
+        <h2 data-i18n="projectsTitle">Machine learning y datos, con resultados que puedo mostrar</h2>
         <p class="section-lead" data-i18n="projectsLead">
-          Sitios web en vivo, Machine Learning y sistemas para operación real.
-          Los proyectos de Machine Learning y Data Science son privados: se hicieron para industria real y no puedo compartir el código ni demos públicos.
+          Casos de predicción, visión por computadora y NLP. Donde hay una métrica, la incluyo.
+          Son proyectos privados: se hicieron para la industria real, así que no puedo compartir el código ni demos públicos.
         </p>
       </div>
 
@@ -149,13 +181,14 @@
         <h3>NYC Taxi Fare and Trip Duration Prediction</h3>
         <p data-i18n="nycP1">
           Predigo la tarifa y la duración de un viaje en taxi en Nueva York con datos disponibles al inicio del viaje:
-          coordenadas de recogida y destino, distancia, hora de inicio, pasajeros y tipo de tarifa (estándar o aeropuerto).
-          Así pasajeros y conductores pueden decidir mejor cuándo salir o qué viaje conviene más, sobre todo frente al surge pricing.
+          coordenadas de recogida y destino, distancia, hora de inicio, número de pasajeros y tipo de tarifa (estándar o aeropuerto).
+          Así pasajeros y conductores pueden decidir mejor cuándo salir o qué viaje conviene más, sobre todo frente a los precios dinámicos (surge pricing).
         </p>
         <p data-i18n="nycP2">
           Entreno modelos supervisados y redes neuronales sobre millones de viajes, con análisis de series de tiempo.
-          El trabajo también puede extenderse a factores como tráfico o clima, y a predecir demanda de pickups por zona para apoyar a despachadores.
+          El trabajo también puede extenderse a factores como tráfico o clima, y a predecir la demanda de recogidas por zona para apoyar a despachadores.
         </p>
+        <!-- TODO [completar]: cifra exacta de viajes si se quiere publicar; MAE o RMSE de tarifa y duración frente a un baseline. -->
         <ul class="chips" data-i18n-aria="projectTechAria" aria-label="Tecnologías del proyecto">
           <li>Scikit-learn</li>
           <li>Pandas</li>
@@ -167,6 +200,152 @@
         </ul>
         <p class="project-note" data-i18n="nycNote">Proyecto en curso · privado para industria real — sin demo público.</p>
       </article>
+
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project-meta"><span data-i18n="tagSalaryMeta">Machine Learning · Predicción</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
+          <h3 data-i18n="pSalaryTitle">Predicción de salarios de futbolistas</h3>
+          <p data-i18n="pSalary">Recolecté y analicé datos históricos de jugadores a través de una API, con Python y Pandas. Limpié el dataset, generé variables nuevas, hice ingeniería de características y estandarización, y seleccioné métricas y modelos base para estimar niveles salariales.</p>
+          <ul class="metrics">
+            <li data-i18n="pSalaryM1">MAE del modelo inicial: USD 6 M</li>
+            <li data-i18n="pSalaryM2">Reducción del MAE del 50 % con un modelo final de regresión por árbol de decisión</li>
+          </ul>
+          <ul class="chips compact" aria-label="Tecnologías">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>Decision Tree</li>
+          </ul>
+          <!-- TODO [completar]: 1–2 frases sobre el agente LLM (qué hace, cómo se relaciona con el modelo, qué ve el usuario). Clave i18n sugerida: pSalaryAgent. Si queda vacía, no se pinta. -->
+          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
+        </article>
+        <article class="project reveal delay-1">
+          <div class="project-meta"><span data-i18n="tagVision">Visión por computadora</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
+          <h3 data-i18n="pCarsTitle">Clasificación de vehículos para e-commerce</h3>
+          <p data-i18n="pCars">Predice la marca y el modelo de un vehículo a partir de imágenes. Trabajé con un dataset de 196 clases: limpieza, preprocesamiento y aumento de datos, y entrené un modelo de clasificación con redes neuronales convolucionales. Lo expuse mediante una API desplegada en AWS con Docker.</p>
+          <ul class="metrics">
+            <li data-i18n="pCarsM">82 % de precisión en la predicción combinada (marca y modelo)</li>
+          </ul>
+          <ul class="chips compact" aria-label="Tecnologías">
+            <li>CNN</li>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>HTTP APIs</li>
+          </ul>
+          <!-- TODO [completar]: PyTorch o Keras, el que se haya usado; enlace o write-up si puede publicarse. -->
+          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
+        </article>
+        <article class="project reveal">
+          <div class="project-meta"><span data-i18n="tagDataScience">Data Science</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
+          <h3 data-i18n="pCreditTitle">Análisis de riesgo crediticio</h3>
+          <p data-i18n="pCredit">Predice si una persona que solicita un crédito hipotecario podrá pagar su deuda, sobre el caso Home Credit. Manipulé y visualicé los datos, preprocesé más de 350.000 transacciones y entrené varios modelos supervisados.</p>
+          <ul class="metrics">
+            <li data-i18n="pCreditM1">Más de 350.000 transacciones</li>
+            <li data-i18n="pCreditM2">ROC AUC &gt; 0,72</li>
+          </ul>
+          <ul class="chips compact" aria-label="Tecnologías">
+            <li>Decision Tree</li>
+            <li>XGBoost</li>
+            <li>LightGBM</li>
+          </ul>
+          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
+        </article>
+        <article class="project reveal delay-1">
+          <div class="project-meta"><span data-i18n="tagNlp">Machine Learning · NLP</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
+          <h3 data-i18n="pReviewsTitle">Clasificación de reseñas y sentimiento</h3>
+          <p data-i18n="pReviews">Modelo que clasifica opiniones positivas o negativas en reseñas de películas. Preproceso el texto, lo vectorizo con bolsa de palabras (BoW) y TF-IDF, y entreno un modelo de embeddings de palabras.</p>
+          <ul class="chips compact" aria-label="Tecnologías">
+            <li>Embeddings</li>
+            <li>TF-IDF</li>
+            <li>BoW</li>
+          </ul>
+          <!-- TODO [completar]: accuracy, F1 o AUC si se tiene; solo entonces mostrar una métrica numérica. Stack concreto (scikit-learn, PyTorch, etc.). -->
+          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section about">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="expEyebrow">Trayectoria</p>
+        <h2 data-i18n="expTitle">Experiencia y formación</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <article class="job">
+            <h3 data-i18n="expAnyoneRole">Anyone AI — Ingeniero de Aprendizaje Automático</h3>
+            <p class="job-meta" data-i18n="expAnyoneDates">Febrero de 2026 – actualidad · Colombia</p>
+            <p data-i18n="expAnyoneBody">Diseño, entreno y despliego modelos de aprendizaje automático en problemas de NLP, visión por computadora y predicción, con puesta en producción usando Docker y AWS cuando aplica. Los casos de sentimiento, vehículos, riesgo crediticio y predicción de salarios están detallados en la sección de proyectos.</p>
+          </article>
+          <article class="job">
+            <h3 data-i18n="expSmurfitRole">Smurfit Westrock — Desarrollador de software</h3>
+            <p class="job-meta" data-i18n="expSmurfitDates">Agosto de 2025 – febrero de 2026 · Colombia</p>
+            <!-- TODO [completar]: confirmar el cargo y las fechas si el contrato fue de prácticas profesionales. -->
+            <p data-i18n="expSmurfitBody">Construí desde cero un aplicativo de control logístico de troqueles, de requerimiento a producción, en un entorno donde no había un equipo de desarrollo previo. El sistema quedó operativo en la planta. Stack: React, Node.js y MySQL.</p>
+          </article>
+          <div class="education">
+            <p class="scope-label" data-i18n="eduTitle">Formación</p>
+            <ul>
+              <li data-i18n="eduAnyone">Especialización en Machine Learning — Anyone AI</li>
+              <li data-i18n="eduSena">Tecnólogo en Análisis y Desarrollo de Software (ADSO) — SENA</li>
+            </ul>
+            <!-- TODO [completar]: fechas o el nombre exacto del programa de Anyone AI y fechas del SENA. -->
+          </div>
+        </div>
+        <figure class="about-photo reveal delay-1">
+          <picture>
+            <source type="image/avif" srcset="assets/portrait-432.avif 432w, assets/portrait-864.avif 864w" sizes="(min-width: 900px) 40vw, 90vw" />
+            <source type="image/webp" srcset="assets/portrait-432.webp 432w, assets/portrait-864.webp 864w" sizes="(min-width: 900px) 40vw, 90vw" />
+            <img src="assets/portrait-864.webp" data-i18n-alt="aboutImgAlt" alt="Retrato de Joan Orobio" width="864" height="1152" loading="lazy" decoding="async" />
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="stack" class="section stack">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="stackEyebrow">Stack</p>
+        <h2 data-i18n="stackTitle">Herramientas con las que trabajo</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card reveal">
+          <h3 data-i18n="stackMl">Machine learning y datos</h3>
+          <ul class="chips" aria-label="Machine learning y datos">
+            <li>Python</li>
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>scikit-learn</li>
+            <li>PyTorch</li>
+            <li>Keras</li>
+            <li>XGBoost</li>
+            <li>LightGBM</li>
+          </ul>
+        </div>
+        <div class="stack-card reveal delay-1">
+          <h3 data-i18n="stackCloud">MLOps y nube</h3>
+          <ul class="chips" aria-label="MLOps y nube">
+            <li>Docker</li>
+            <li>AWS</li>
+          </ul>
+        </div>
+        <div class="stack-card reveal delay-2">
+          <h3 data-i18n="stackFull">Full stack</h3>
+          <ul class="chips" aria-label="Full stack">
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>SQL</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="trabajo-web" class="section web-work">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="webWorkEyebrow">También en la web</p>
+        <h2 data-i18n="webWorkTitle">Sitios y aplicaciones que ya están en uso</h2>
+        <p class="section-lead" data-i18n="webWorkLead">Además de los casos de machine learning, he lanzado sitios en producción y aplicaciones de operación real. Si buscas un sitio para tu negocio, los planes están en la sección siguiente.</p>
+      </div>
 
       <div class="project-list">
         <article class="project reveal">
@@ -200,36 +379,18 @@
           <a class="text-link" href="https://yosoyhelmer.netlify.app/" target="_blank" rel="noopener" data-i18n="viewSite">Ver sitio</a>
         </article>
         <article class="project reveal delay-1">
-          <div class="project-meta"><span>Machine Learning</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
-          <h3 data-i18n="pReviewsTitle">Clasificación de reseñas y sentimiento</h3>
-          <p data-i18n="pReviews">Modelo que lee reseñas de películas y detecta opiniones positivas o negativas con embeddings y TF-IDF.</p>
-          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
-        </article>
-        <article class="project reveal">
-          <div class="project-meta"><span data-i18n="tagVision">Visión por computadora</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
-          <h3 data-i18n="pCarsTitle">Clasificación de vehículos para e-commerce</h3>
-          <p data-i18n="pCars">Predice marca y modelo a partir de imágenes. 82% de precisión en predicción combinada, expuesto por API.</p>
-          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
-        </article>
-        <article class="project reveal delay-1">
-          <div class="project-meta"><span>Data Science</span><span data-i18n="tagPrivate">Privado · Industria</span></div>
-          <h3 data-i18n="pCreditTitle">Análisis de riesgo crediticio</h3>
-          <p data-i18n="pCredit">Predice si un solicitante de crédito hipotecario podrá pagar. +350.000 transacciones y ROC AUC &gt; 0.72.</p>
-          <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
-        </article>
-        <article class="project reveal">
           <div class="project-meta"><span data-i18n="tagWebSecurity">Web · Seguridad</span><span>2025</span></div>
           <h3 data-i18n="pQrTitle">Control de acceso con código QR</h3>
           <p data-i18n="pQr">App para que solo ingresen personas autorizadas con QR. React, TypeScript, Node.js y MySQL.</p>
           <a class="text-link" href="https://github.com/JoanOrobio77/Control_de_Acceso_con_QR" target="_blank" rel="noopener" data-i18n="viewGithub">Ver en GitHub</a>
         </article>
-        <article class="project reveal delay-1">
+        <article class="project reveal">
           <div class="project-meta"><span>E-commerce</span><span>2024</span></div>
           <h3 data-i18n="pBikeTitle">Tienda online de bicicletas</h3>
           <p data-i18n="pBike">Gestión de inventario y ventas en JavaScript vanilla y Angular, con experiencia de compra clara.</p>
           <a class="text-link" href="https://github.com/JoanOrobio77/Online_Store" target="_blank" rel="noopener" data-i18n="viewGithub">Ver en GitHub</a>
         </article>
-        <article class="project reveal">
+        <article class="project reveal delay-1">
           <div class="project-meta"><span data-i18n="tagIndustry">Industria</span><span>Smurfit Westrock</span></div>
           <h3 data-i18n="pDiesTitle">Gestión de troqueles</h3>
           <p data-i18n="pDies">Aplicativo de control logístico de troqueles, de requerimiento a producción, con React, Node.js y MySQL.</p>
@@ -237,18 +398,19 @@
         </article>
       </div>
       <div class="project-links reveal">
-        <a class="btn btn-primary" href="https://github.com/JoanOrobio77" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="https://normawebsite.netlify.app/" target="_blank" rel="noopener" data-i18n="viewDemo">Ver un demo en vivo</a>
+        <a class="btn btn-primary" href="#servicios" data-i18n="webWorkCta">Ver planes de páginas web</a>
+        <a class="btn btn-ghost" href="https://github.com/JoanOrobio77" target="_blank" rel="noopener" data-i18n="webWorkGithub">Ver más en GitHub</a>
       </div>
     </section>
 
     <section id="servicios" class="section services">
       <div class="section-head">
-        <p class="eyebrow" data-i18n="servicesEyebrow">Servicios</p>
-        <h2 data-i18n="servicesTitle">También hago páginas web</h2>
+        <p class="eyebrow" data-i18n="servicesEyebrow">Servicios para negocios</p>
+        <h2 data-i18n="servicesTitle">Páginas web para tu negocio</h2>
         <p class="section-lead" data-i18n="servicesLead">
-          Precios según la complejidad. El tiempo es una estimación; lo cerramos al hablar del alcance.
-          Dominio y hosting quedan a cargo del cliente en todos los planes.
+          Además de mi trabajo en machine learning, diseño y desarrollo sitios web para personas y negocios que necesitan una presencia clara en internet.
+          Los precios dependen de la complejidad. Los tiempos son una estimación; los cerramos al definir el alcance.
+          El dominio y el hosting quedan a cargo del cliente en todos los planes.
         </p>
       </div>
       <div class="pricing">
@@ -256,7 +418,7 @@
           <p class="plan-name" data-i18n="plan1Name">Presencia esencial</p>
           <p class="plan-price">500 <span>USD</span></p>
           <p class="plan-time" data-i18n="plan1Time">Tiempo estimado: 1 a 2 semanas</p>
-          <p class="plan-desc" data-i18n="plan1Desc">Landing page clara para presentarte y que te escriban. Ideal para empezar.</p>
+          <p class="plan-desc" data-i18n="plan1Desc">Una landing clara para presentarte y para que te escriban. Es un buen punto de partida.</p>
           <div class="plan-scope">
             <p class="plan-scope-label" data-i18n="includes">Incluye</p>
             <ul>
@@ -264,7 +426,7 @@
               <li data-i18n="plan1In2">Hasta 5 secciones (inicio, servicios, sobre ti, precios, contacto)</li>
               <li data-i18n="plan1In3">Botón o enlace directo a WhatsApp</li>
               <li data-i18n="plan1In4">2 rondas de cambios</li>
-              <li data-i18n="plan1In5">Entrega lista para publicar en Netlify u similar</li>
+              <li data-i18n="plan1In5">Entrega lista para publicar en Netlify o similar</li>
             </ul>
             <p class="plan-scope-label" data-i18n="excludes">No incluye</p>
             <ul>
@@ -277,7 +439,7 @@
           <a class="plan-cta" data-i18n="quoteWhatsapp" data-i18n-whatsapp="waPlan500" href="https://wa.me/573128540710?text=Hola%20Joan%2C%20me%20interesa%20el%20plan%20de%20500%20USD" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
         </article>
         <article class="plan plan-featured reveal delay-1">
-          <p class="plan-badge" data-i18n="plan2Badge">Más pedido</p>
+          <p class="plan-badge" data-i18n="plan2Badge">El más pedido</p>
           <p class="plan-name" data-i18n="plan2Name">Sitio profesional</p>
           <p class="plan-price">2.500 <span>USD</span></p>
           <p class="plan-time" data-i18n="plan2Time">Tiempo estimado: 4 a 7 semanas</p>
@@ -330,11 +492,9 @@
         </article>
       </div>
       <aside class="seo-bonus reveal">
-        <p class="seo-bonus-label" data-i18n="seoBonusLabel">Bono incluido</p>
-        <p class="seo-bonus-title" data-i18n="seoBonusTitle">Posicionamiento en Google</p>
-        <p data-i18n="seoBonusText">
-          Como bono, en los sitios y aplicaciones web que desarrollo te ayudo con el posicionamiento para que puedan aparecer en Google.
-        </p>
+        <p class="seo-bonus-label" data-i18n="seoBonusLabel">Incluido en los sitios que desarrollo</p>
+        <p class="seo-bonus-title" data-i18n="seoBonusTitle">SEO básico para aparecer en Google</p>
+        <p data-i18n="seoBonusText">En los sitios y aplicaciones web que desarrollo dejo títulos, meta descripción y una estructura clara, para que el sitio pueda ser encontrado en Google.</p>
         <p class="seo-bonus-note" data-i18n="seoBonusNote">Nota: el posicionamiento puede tardar semanas.</p>
       </aside>
     </section>
@@ -343,32 +503,37 @@
       <div class="contact-layout">
         <div class="contact-copy reveal">
           <p class="eyebrow" data-i18n="contactEyebrow">Contacto</p>
-          <h2 data-i18n="contactTitle">Hablemos de tu próximo proyecto</h2>
-          <p data-i18n="contactLead">
-            Ya sea un modelo de Machine Learning, un análisis de datos o una página web:
-            escríbeme y te respondo con claridad sobre alcance, tiempo y precio.
-          </p>
-          <div class="contact-list">
-            <a href="https://wa.me/573128540710" target="_blank" rel="noopener">
-              <span>WhatsApp</span>
-              <strong>+57 312 854 0710</strong>
-            </a>
-            <a href="mailto:orobiojoan39@gmail.com">
-              <span data-i18n="emailLabel">Correo</span>
-              <strong>orobiojoan39@gmail.com</strong>
-            </a>
-            <a href="https://github.com/JoanOrobio77" target="_blank" rel="noopener">
-              <span>GitHub</span>
-              <strong>github.com/JoanOrobio77</strong>
-            </a>
-            <a href="https://www.linkedin.com/in/joan-andres-orobio-paz" target="_blank" rel="noopener">
-              <span>LinkedIn</span>
-              <strong>joan-andres-orobio-paz</strong>
-            </a>
+          <h2 data-i18n="contactTitle">Hablemos</h2>
+          <p data-i18n="contactLead">Puedes escribirme si estás contratando, o si necesitas un sitio web. Te respondo con claridad.</p>
+
+          <div class="contact-paths">
+            <div class="contact-path">
+              <h3 data-i18n="contactHireTitle">Si estás contratando</h3>
+              <p data-i18n="contactHireLead">Si buscas un perfil de machine learning, data science, MLOps o full stack, el camino más directo es el CV o LinkedIn. También puedes escribirme al correo.</p>
+              <ul class="contact-links">
+                <li><a class="text-link" href="cv/Joan-Orobio-CV.pdf" data-i18n="heroCtaCv">Descargar CV</a></li>
+                <li><a class="text-link" href="https://www.linkedin.com/in/joan-andres-orobio-paz" target="_blank" rel="noopener">LinkedIn · joan-andres-orobio-paz</a></li>
+                <li><a class="text-link" href="mailto:orobiojoan39@gmail.com"><span data-i18n="emailLabel">Correo</span> · orobiojoan39@gmail.com</a></li>
+                <li><a class="text-link" href="https://github.com/JoanOrobio77" target="_blank" rel="noopener">GitHub · JoanOrobio77</a></li>
+              </ul>
+            </div>
+            <div class="contact-path">
+              <h3 data-i18n="contactClientTitle">Si necesitas una página web</h3>
+              <p data-i18n="contactClientLead">Si quieres una landing, un sitio o una plataforma, escríbeme por WhatsApp o al correo y te respondo sobre alcance, tiempo y precio.</p>
+              <ul class="contact-links">
+                <li><a class="text-link" href="https://wa.me/573128540710" target="_blank" rel="noopener" data-i18n-whatsapp="waHero">WhatsApp · +57 312 854 0710</a></li>
+                <li><a class="text-link" href="mailto:orobiojoan39@gmail.com"><span data-i18n="emailLabel">Correo</span> · orobiojoan39@gmail.com</a></li>
+                <li><a class="text-link" href="#servicios" data-i18n="webWorkCta">Ver planes de páginas web</a></li>
+              </ul>
+            </div>
           </div>
         </div>
         <figure class="contact-photo reveal delay-1">
-          <img src="assets/cta-point.png" data-i18n-alt="contactImgAlt" alt="Joan Orobio señalando hacia la cámara" />
+          <picture>
+            <source type="image/avif" srcset="assets/cta-point-432.avif 432w, assets/cta-point-864.avif 864w" sizes="(min-width: 900px) 40vw, 90vw" />
+            <source type="image/webp" srcset="assets/cta-point-432.webp 432w, assets/cta-point-864.webp 864w" sizes="(min-width: 900px) 40vw, 90vw" />
+            <img src="assets/cta-point-864.webp" data-i18n-alt="contactImgAlt" alt="Joan Orobio señalando hacia la cámara" width="864" height="1152" loading="lazy" decoding="async" />
+          </picture>
         </figure>
       </div>
     </section>
@@ -376,7 +541,7 @@
 
   <footer class="site-footer">
     <p data-i18n-html="footerCopy">© <span id="year"></span> Joan Orobio · Palmira, Colombia</p>
-    <p data-i18n="footerRoles">Ingeniero de Aprendizaje Automático · Científico de Datos · Páginas web</p>
+    <p data-i18n="footerRoles">Ingeniero de Aprendizaje Automático · Científico de Datos · También páginas web</p>
   </footer>
 
   <script src="script.js"></script>
