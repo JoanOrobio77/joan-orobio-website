@@ -119,7 +119,7 @@ const translations = {
     servicesLead:
       "Además de mi trabajo en machine learning, diseño y desarrollo sitios web para personas y negocios que necesitan una presencia clara en internet. Los precios dependen de la complejidad. Los tiempos son una estimación; los cerramos al definir el alcance. El dominio y el hosting quedan a cargo del cliente en todos los planes.",
     planFrom: "Desde",
-    paymentNote: "Forma de pago: 50 % al iniciar el proyecto y 50 % al entregarlo.",
+    paymentNote: "Forma de pago: 50 % al iniciar el proyecto y 50 % al entregarlo. También podemos llegar a un acuerdo para pagar en cuotas.",
     plan1Name: "Presencia esencial",
     plan1Time: "Tiempo estimado: 1 a 2 semanas",
     plan1Desc: "Una landing clara para presentarte y para que te escriban. Es un buen punto de partida.",
@@ -306,7 +306,7 @@ const translations = {
     servicesLead:
       "Alongside my machine learning work, I design and build websites for people and businesses that need a clear presence online. Pricing depends on complexity. Timelines are estimates; we lock them in when we define the scope. Domain and hosting are paid by the client on every plan.",
     planFrom: "From",
-    paymentNote: "Payment: 50% to start the project and 50% on delivery.",
+    paymentNote: "Payment: 50% to start the project and 50% on delivery. We can also agree on a payment plan in installments.",
     plan1Name: "Essential presence",
     plan1Time: "Estimated time: 1 to 2 weeks",
     plan1Desc: "A clear landing page to present yourself and make it easy for people to reach you. A solid place to start.",
