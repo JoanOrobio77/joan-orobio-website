@@ -76,7 +76,7 @@
       <a class="nav-mobile-only nav-wa" href="https://wa.me/573128540710" target="_blank" rel="noopener" data-i18n-whatsapp="waHero">WhatsApp</a>
     </nav>
     <div class="header-actions">
-      <button type="button" class="lang-toggle" id="langToggle" aria-pressed="false" data-i18n-aria="langToggleAria" aria-label="Idioma actual: español. Cambiar a inglés.">
+      <button type="button" class="lang-toggle" id="langToggle" aria-pressed="false" data-i18n-aria="langToggleAria" aria-label="Idioma actual: español (ES). Cambiar a inglés (EN).">
         <span class="lang-code">ES</span>
         <span class="lang-switch" aria-hidden="true">
           <span class="lang-knob"></span>
@@ -113,42 +113,15 @@
         <div class="hero-actions reveal delay-3">
           <!-- TODO [completar]: Joan debe subir el archivo a site/cv/Joan-Orobio-CV.pdf. Hasta entonces este enlace puede dar 404. -->
           <a class="btn btn-primary" href="cv/Joan-Orobio-CV.pdf" data-i18n="heroCtaCv">Descargar CV</a>
-          <a class="btn btn-ghost" href="#proyectos" data-i18n="heroCtaProjects">Ver proyectos</a>
-          <a class="btn btn-whatsapp" data-i18n="heroCtaWhatsapp" data-i18n-whatsapp="waHero" href="https://wa.me/573128540710?text=Hola%20Joan%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/joan-andres-orobio-paz" target="_blank" rel="noopener" data-i18n="heroCtaLinkedin">Contáctame / LinkedIn</a>
         </div>
         <p class="hero-secondary reveal delay-3">
-          <a href="https://www.linkedin.com/in/joan-andres-orobio-paz" target="_blank" rel="noopener" data-i18n="heroCtaLinkedin">Contáctame en LinkedIn</a>
+          <a href="#proyectos" data-i18n="heroCtaProjects">Ver proyectos</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://wa.me/573128540710?text=Hola%20Joan%2C%20quiero%20hablar%20sobre%20un%20proyecto" target="_blank" rel="noopener" data-i18n="heroCtaWhatsapp" data-i18n-whatsapp="waHero">Hablar por WhatsApp</a>
           <span aria-hidden="true">·</span>
           <a href="#servicios" data-i18n="heroWebLink">¿Necesitas una página web para tu negocio?</a>
         </p>
-      </div>
-    </section>
-
-    <section id="roles" class="section roles">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="rolesEyebrow">Lo que hago</p>
-        <h2 data-i18n="rolesTitle">Mis dos roles principales</h2>
-        <p class="section-lead" data-i18n="rolesLead">Sin tecnicismos: así te ayudo en el día a día de un negocio o un producto digital.</p>
-      </div>
-      <div class="roles-grid">
-        <article class="role reveal">
-          <p class="role-tag" data-i18n="roleTag">Rol principal</p>
-          <h3 data-i18n="roleMlTitle">Ingeniero de Aprendizaje Automático</h3>
-          <p data-i18n="roleMl">
-            Enseño a las computadoras a reconocer patrones: por ejemplo, si un comentario es positivo o negativo,
-            qué marca tiene un producto en una foto, o si alguien podría pagar un crédito.
-            Diseño, entreno y publico modelos que trabajan solos con datos reales.
-          </p>
-        </article>
-        <article class="role reveal delay-1">
-          <p class="role-tag" data-i18n="roleTag">Rol principal</p>
-          <h3 data-i18n="roleDsTitle">Científico de Datos</h3>
-          <p data-i18n="roleDs">
-            Miro tus números y te cuento qué está pasando: qué clientes compran más, dónde se pierde dinero
-            o qué conviene hacer mañana. Limpio datos, encuentro la historia detrás de las cifras
-            y te la entrego en un lenguaje que cualquiera puede entender.
-          </p>
-        </article>
       </div>
     </section>
 
@@ -161,45 +134,6 @@
           Son proyectos privados: se hicieron para la industria real, así que no puedo compartir el código ni demos públicos.
         </p>
       </div>
-
-      <article class="now-working reveal">
-        <p class="now-working-label" data-i18n="nowLabel">Trabajando actualmente</p>
-        <div class="project-meta">
-          <span>Machine Learning</span>
-          <span data-i18n="nycIndustries">Transporte · Ridesharing · Logística</span>
-          <span class="difficulty" data-i18n-aria="nycDifficultyAria" aria-label="Dificultad 4 de 5">
-            <span data-i18n="difficulty">Dificultad</span>
-            <span class="stars" aria-hidden="true">
-              <span class="star is-on">★</span>
-              <span class="star is-on">★</span>
-              <span class="star is-on">★</span>
-              <span class="star is-on">★</span>
-              <span class="star">★</span>
-            </span>
-          </span>
-        </div>
-        <h3>NYC Taxi Fare and Trip Duration Prediction</h3>
-        <p data-i18n="nycP1">
-          Predigo la tarifa y la duración de un viaje en taxi en Nueva York con datos disponibles al inicio del viaje:
-          coordenadas de recogida y destino, distancia, hora de inicio, número de pasajeros y tipo de tarifa (estándar o aeropuerto).
-          Así pasajeros y conductores pueden decidir mejor cuándo salir o qué viaje conviene más, sobre todo frente a los precios dinámicos (surge pricing).
-        </p>
-        <p data-i18n="nycP2">
-          Entreno modelos supervisados y redes neuronales sobre millones de viajes, con análisis de series de tiempo.
-          El trabajo también puede extenderse a factores como tráfico o clima, y a predecir la demanda de recogidas por zona para apoyar a despachadores.
-        </p>
-        <!-- TODO [completar]: cifra exacta de viajes si se quiere publicar; MAE o RMSE de tarifa y duración frente a un baseline. -->
-        <ul class="chips" data-i18n-aria="projectTechAria" aria-label="Tecnologías del proyecto">
-          <li>Scikit-learn</li>
-          <li>Pandas</li>
-          <li>TensorFlow</li>
-          <li>Neural Networks</li>
-          <li>Time-series</li>
-          <li>HTTP APIs</li>
-          <li>Docker</li>
-        </ul>
-        <p class="project-note" data-i18n="nycNote">Proyecto en curso · privado para industria real — sin demo público.</p>
-      </article>
 
       <div class="project-list">
         <article class="project reveal">
@@ -262,6 +196,73 @@
           <p class="project-note" data-i18n="privateNote">Proyecto privado para industria real — sin demo público.</p>
         </article>
       </div>
+
+      <article class="now-working reveal">
+        <p class="now-working-label" data-i18n="nowLabel">Trabajando actualmente</p>
+        <div class="project-meta">
+          <span>Machine Learning</span>
+          <span data-i18n="nycIndustries">Transporte · Ridesharing · Logística</span>
+          <span class="difficulty" data-i18n-aria="nycDifficultyAria" aria-label="Dificultad 4 de 5">
+            <span data-i18n="difficulty">Dificultad</span>
+            <span class="stars" aria-hidden="true">
+              <span class="star is-on">★</span>
+              <span class="star is-on">★</span>
+              <span class="star is-on">★</span>
+              <span class="star is-on">★</span>
+              <span class="star">★</span>
+            </span>
+          </span>
+        </div>
+        <h3>NYC Taxi Fare and Trip Duration Prediction</h3>
+        <p data-i18n="nycP1">
+          Predigo la tarifa y la duración de un viaje en taxi en Nueva York con datos disponibles al inicio del viaje:
+          coordenadas de recogida y destino, distancia, hora de inicio, número de pasajeros y tipo de tarifa (estándar o aeropuerto).
+          Así pasajeros y conductores pueden decidir mejor cuándo salir o qué viaje conviene más, sobre todo frente a los precios dinámicos (surge pricing).
+        </p>
+        <p data-i18n="nycP2">
+          Entreno modelos supervisados y redes neuronales sobre millones de viajes, con análisis de series de tiempo.
+          El trabajo también puede extenderse a factores como tráfico o clima, y a predecir la demanda de recogidas por zona para apoyar a despachadores.
+        </p>
+        <!-- TODO [completar]: cifra exacta de viajes si se quiere publicar; MAE o RMSE de tarifa y duración frente a un baseline. -->
+        <ul class="chips" data-i18n-aria="projectTechAria" aria-label="Tecnologías del proyecto">
+          <li>Scikit-learn</li>
+          <li>Pandas</li>
+          <li>TensorFlow</li>
+          <li>Neural Networks</li>
+          <li>Time-series</li>
+          <li>HTTP APIs</li>
+          <li>Docker</li>
+        </ul>
+        <p class="project-note" data-i18n="nycNote">Proyecto en curso · privado para industria real — sin demo público.</p>
+      </article>
+    </section>
+
+    <section id="roles" class="section roles">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="rolesEyebrow">Lo que hago</p>
+        <h2 data-i18n="rolesTitle">Mis dos roles principales</h2>
+        <p class="section-lead" data-i18n="rolesLead">Sin tecnicismos: así te ayudo en el día a día de un negocio o un producto digital.</p>
+      </div>
+      <div class="roles-grid">
+        <article class="role reveal">
+          <p class="role-tag" data-i18n="roleTag">Rol principal</p>
+          <h3 data-i18n="roleMlTitle">Ingeniero de Aprendizaje Automático</h3>
+          <p data-i18n="roleMl">
+            Enseño a las computadoras a reconocer patrones: por ejemplo, si un comentario es positivo o negativo,
+            qué marca tiene un producto en una foto, o si alguien podría pagar un crédito.
+            Diseño, entreno y publico modelos que trabajan solos con datos reales.
+          </p>
+        </article>
+        <article class="role reveal delay-1">
+          <p class="role-tag" data-i18n="roleTag">Rol principal</p>
+          <h3 data-i18n="roleDsTitle">Científico de Datos</h3>
+          <p data-i18n="roleDs">
+            Miro tus números y te cuento qué está pasando: qué clientes compran más, dónde se pierde dinero
+            o qué conviene hacer mañana. Limpio datos, encuentro la historia detrás de las cifras
+            y te la entrego en un lenguaje que cualquiera puede entender.
+          </p>
+        </article>
+      </div>
     </section>
 
     <section id="experiencia" class="section about">
@@ -292,7 +293,11 @@
           </div>
         </div>
         <figure class="about-photo reveal delay-1">
-          <img src="assets/portrait-new.png" data-i18n-alt="aboutImgAlt" alt="Retrato de Joan Orobio" width="384" height="512" loading="lazy" decoding="async" />
+          <picture>
+            <source type="image/avif" srcset="assets/portrait-new.avif" />
+            <source type="image/webp" srcset="assets/portrait-new.webp" />
+            <img src="assets/portrait-new.png" data-i18n-alt="aboutImgAlt" alt="Retrato de Joan Orobio" width="384" height="512" loading="lazy" decoding="async" />
+          </picture>
         </figure>
       </div>
     </section>
